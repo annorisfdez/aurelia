@@ -1,6 +1,5 @@
 # Sponsors & Institutional Patrons (`Aurelia AI`)
 
-[![Sponsor via Solana](https://img.shields.io/badge/Sponsor_via_Solana-3HvUMC...fdzvBdm-14F195?style=for-the-badge&logo=solana&logoColor=black)](#)
 [![License: Proprietary](https://img.shields.io/badge/License-Proprietary_%2F_All_Rights_Reserved-0b1120?style=for-the-badge)](./LICENSE)
 
 **Aurelia AI — Enterprise Intelligence & Business Automation Platform** is maintained with an uncompromising commitment to self-hosted data sovereignty, document-grounded RAG workspaces, visual agent workflows, and Model Context Protocol (MCP) security guardrails.
