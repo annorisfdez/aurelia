@@ -199,7 +199,7 @@ The **complete downloadable self-hosted source code** (`Frontend :3000`, `API/RA
    - Star [`annoris/aurelia`](https://github.com/annoris/aurelia) and submit a high-signal Pull Request (documentation improvements, MCP guardrail specs, workflow blueprints, translations) or detailed technical audit Issue following **[`CONTRIBUTING.md`](./CONTRIBUTING.md)**. Approved contributors receive an official GitHub invite to `annoris/aurelia-pro-source`.
 2. **⚡ Sponsorware Vault (Solana Mainnet Fast-Track)**:
    - Support independent self-hosted AI engineering via our official Solana Mainnet Sponsorware Vault to unlock instant collaborator access to `annoris/aurelia-pro-source`:
-   - **Official Solana Mainnet Wallet:** `3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm`
+   - **Official Solana Mainnet Wallet:** ``
    - Include your GitHub handle (`@username`) in the transaction memo or share the Base58 transaction signature as described in **[`CONTRIBUTING.md`](./CONTRIBUTING.md)**.
 
 ---
