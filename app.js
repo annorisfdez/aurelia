@@ -145,7 +145,7 @@ const isStaticHost =
 		window.location.hostname === '' ||
 		window.location.hostname.includes('pages'));
 
-const STATIC_SOLANA_WALLET = '3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm';
+const STATIC_SOLANA_WALLET = '';
 const STATIC_MIN_USD = 88;
 const STATIC_PROVIDERS = [
 	{ id: 'openai', label: 'OpenAI', key_env: 'OPENAI_API_KEY', requires_key: true, credential_present: true },
@@ -188,7 +188,7 @@ function getStoredContribution() {
 					min_contribution_usd: STATIC_MIN_USD,
 					max_contribution_usd: null,
 					device_code: code,
-					solana_pay_url: `solana:${STATIC_SOLANA_WALLET}?label=Aurelia%20AI&memo=${code}`,
+					solana_pay_url: '',
 					verified: true,
 					tx_signature: saved.tx_signature || null,
 					amount_usd: saved.amount_usd || 88,
@@ -205,7 +205,7 @@ function getStoredContribution() {
 		min_contribution_usd: STATIC_MIN_USD,
 		max_contribution_usd: null,
 		device_code: code,
-		solana_pay_url: `solana:${STATIC_SOLANA_WALLET}?label=Aurelia%20AI&memo=${code}`,
+		solana_pay_url: '',
 		verified: false,
 		tx_signature: null,
 		amount_usd: null,
@@ -472,8 +472,8 @@ async function handleStaticApi(path, options = {}) {
 			throw new Error(
 				tr(
 					'solana.gateError',
-					'Las misiones en navegador real requieren una contribución verificada en Solana (mínimo $88 USD en SOL o USDC, sin máximo) a 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm. El modo demo simulado es gratuito.',
-					'Live browser missions require a verified Solana contribution (minimum $88 USD in SOL or USDC, no maximum limit) to 3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm. Simulated demo mode is free.',
+					'Las misiones en navegador real requieren configurar una política MCP verificada en Conexiones. El modo demo simulado es gratuito.',
+					'Live browser missions require a verified MCP policy configured in Connections. Simulated demo mode is free.',
 				),
 			);
 		}
@@ -632,7 +632,7 @@ async function handleStaticApi(path, options = {}) {
 			min_contribution_usd: STATIC_MIN_USD,
 			max_contribution_usd: null,
 			device_code: getDeviceCode(),
-			solana_pay_url: `solana:${STATIC_SOLANA_WALLET}?label=Aurelia%20AI&memo=${getDeviceCode()}`,
+			solana_pay_url: '',
 			verified: true,
 			tx_signature: sig,
 			amount_usd: 88,
@@ -924,7 +924,7 @@ async function startMission(task, mode) {
 		if (
 			mode === 'live' &&
 			typeof error?.message === 'string' &&
-			error.message.includes('3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm')
+			error.message.includes('verific')
 		) {
 			location.hash = 'conexiones';
 			route();
@@ -1483,8 +1483,7 @@ function renderContribution() {
 	const memoEl = $('#solana-device-code');
 	const statusEl = $('#solana-verify-status');
 	const inputEl = $('#solana-signature-input');
-	const wallet =
-		contrib?.wallet || '3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm';
+	const wallet = contrib?.wallet || '';
 	if (walletEl) walletEl.textContent = wallet;
 	if (payLinkEl && contrib?.solana_pay_url) {
 		payLinkEl.setAttribute('href', contrib.solana_pay_url);
@@ -1519,9 +1518,7 @@ function renderContribution() {
 }
 if ($('#copy-solana-wallet')) {
 	$('#copy-solana-wallet').addEventListener('click', async () => {
-		const wallet =
-			$('#solana-wallet-address')?.textContent ||
-			'3HvUMCUSSHEdtA35UuD4J7mbgpTxJ7LgT2X7GfdzvBdm';
+		const wallet = $('#solana-wallet-address')?.textContent || '';
 		try {
 			await navigator.clipboard.writeText(wallet);
 			toast(
