@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://annoris.github.io/aurelia/">
+  <a href="https://annorisfdez.github.io/aurelia/">
     <img src="./docs/media/logo.svg" alt="Aurelia AI Logo" width="220" />
   </a>
 
@@ -13,23 +13,23 @@
   </p>
 
   <p>
-    <a href="https://annoris.github.io/aurelia/">
-      <img src="https://img.shields.io/badge/🌐%20Launch%20Live%20Interactive%20UI-annoris.github.io%2Faurelia-0F766E?style=for-the-badge&labelColor=0B1115" alt="Launch Live Interactive UI" />
+    <a href="https://annorisfdez.github.io/aurelia/">
+      <img src="https://img.shields.io/badge/🌐%20Launch%20Live%20Interactive%20UI-annorisfdez.github.io%2Faurelia-0F766E?style=for-the-badge&labelColor=0B1115" alt="Launch Live Interactive UI" />
     </a>
     &nbsp;
-    <a href="https://github.com/annoris/aurelia">
-      <img src="https://img.shields.io/badge/⭐%20Star%20this%20Repo-annoris%2Faurelia-F59E0B?style=for-the-badge&labelColor=0B1115" alt="Star this Repo" />
+    <a href="https://github.com/annorisfdez/aurelia">
+      <img src="https://img.shields.io/badge/⭐%20Star%20this%20Repo-annorisfdez%2Faurelia-F59E0B?style=for-the-badge&labelColor=0B1115" alt="Star this Repo" />
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/annoris/aurelia/stargazers">
+    <a href="https://github.com/annorisfdez/aurelia/stargazers">
       <img src="https://img.shields.io/github/stars/annoris/aurelia?style=for-the-badge&color=F59E0B&labelColor=0B1115" alt="GitHub Stars" />
     </a>
-    <a href="https://github.com/annoris/aurelia/network/members">
+    <a href="https://github.com/annorisfdez/aurelia/network/members">
       <img src="https://img.shields.io/github/forks/annoris/aurelia?style=for-the-badge&color=14B8A6&labelColor=0B1115" alt="GitHub Forks" />
     </a>
-    <a href="https://github.com/annoris/aurelia/issues">
+    <a href="https://github.com/annorisfdez/aurelia/issues">
       <img src="https://img.shields.io/github/issues/annoris/aurelia?style=for-the-badge&color=F8FAFC&labelColor=0B1115" alt="GitHub Issues" />
     </a>
     <br />
@@ -54,7 +54,7 @@
   <img src="./docs/media/aurelia-preview.gif" alt="Aurelia AI Live Platform" width="100%" />
   <br />
   <h3>⭐ Own your AI stack. Star <code>annoris/aurelia</code> &amp; test the Live Interactive UI right now!</h3>
-  <sub><em>Explora los 24 flujos empresariales en vivo en <a href="https://annoris.github.io/aurelia/">annoris.github.io/aurelia</a> — bilingüe EN / ES, sin registros ni fricción.</em></sub>
+  <sub><em>Explora los 24 flujos empresariales en vivo en <a href="https://annorisfdez.github.io/aurelia/">annorisfdez.github.io/aurelia</a> — bilingüe EN / ES, sin registros ni fricción.</em></sub>
 </div>
 
 ---
@@ -187,19 +187,17 @@ flowchart TB
 
 ## 🔒 Contribute or Sponsor to Unlock Full Self-Hosted Source (`annoris/aurelia-pro-source`)
 
-This public repository (**[`annoris/aurelia`](https://github.com/annoris/aurelia)**) gives everyone immediate access to:
-- The **Live Interactive UI** ([`annoris.github.io/aurelia`](https://annoris.github.io/aurelia/)) with 24 real business presets in EN &amp; ES
+This public repository (**[`annoris/aurelia`](https://github.com/annorisfdez/aurelia)**) gives everyone immediate access to:
+- The **Live Interactive UI** ([`annorisfdez.github.io/aurelia`](https://annorisfdez.github.io/aurelia/)) with 24 real business presets in EN &amp; ES
 - The full **3-tier architecture documentation** &amp; real platform screenshots in `./docs/media/`
 
-The **complete downloadable self-hosted source code** (`Frontend :3000`, `API/RAG/MCP Server :3001`, `Document Collector :8888`, Dockerless local runtime, and full CRM/MCP modules) lives in the private repository **[`annoris/aurelia-pro-source`](https://github.com/annoris/aurelia-pro-source)**.
+The **complete downloadable self-hosted source code** (`Frontend :3000`, `API/RAG/MCP Server :3001`, `Document Collector :8888`, Dockerless local runtime, and full CRM/MCP modules) lives in the private repository **[`annoris/aurelia-pro-source`](https://github.com/annorisfdez/aurelia-pro-source)**.
 
 ### Two Ways to Unlock `annoris/aurelia-pro-source`
 
 1. **🤝 Contribute-to-Unlock (Open-Source Contributors)**:
-   - Star [`annoris/aurelia`](https://github.com/annoris/aurelia) and submit a high-signal Pull Request (documentation improvements, MCP guardrail specs, workflow blueprints, translations) or detailed technical audit Issue following **[`CONTRIBUTING.md`](./CONTRIBUTING.md)**. Approved contributors receive an official GitHub invite to `annoris/aurelia-pro-source`.
-2. **⚡ Sponsorware Vault (Solana Mainnet Fast-Track)**:
-   - Support independent self-hosted AI engineering via our official Solana Mainnet Sponsorware Vault to unlock instant collaborator access to `annoris/aurelia-pro-source`:
-   - **Official Solana Mainnet Wallet:** ``
+   - Star [`annoris/aurelia`](https://github.com/annorisfdez/aurelia) and submit a high-signal Pull Request (documentation improvements, MCP guardrail specs, workflow blueprints, translations) or detailed technical audit Issue following **[`CONTRIBUTING.md`](./CONTRIBUTING.md)**. Approved contributors receive an official GitHub invite to `annoris/aurelia-pro-source`.
+2. **⚡ Sponsorware Vault ( Fast-Track)**:
    - Include your GitHub handle (`@username`) in the transaction memo or share the Base58 transaction signature as described in **[`CONTRIBUTING.md`](./CONTRIBUTING.md)**.
 
 ---
@@ -209,15 +207,15 @@ The **complete downloadable self-hosted source code** (`Frontend :3000`, `API/RA
 Believe businesses deserve private, citation-grounded AI with real guardrails? Help put **Aurelia AI** on the radar:
 
 <div align="center">
-  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20Aurelia%20AI%20%E2%80%94%20a%20Self-Hosted%20Enterprise%20AI%20Platform%20with%20Citation-Grounded%20RAG%2C%205-Node%20Visual%20Agent%20Workflows%2C%20Local%20CRM%2C%20MCP%20Guardrails%20%26%20Multi-LLM%20Routing%20%F0%9F%94%A5%20Live%20UI%3A&url=https%3A%2F%2Fgithub.com%2Fannoris%2Faurelia&hashtags=AIAgents,RAG,SelfHosted,MCP,OpenSource,GitHubTrending">
+  <a href="https://twitter.com/intent/tweet?text=Just%20discovered%20Aurelia%20AI%20%E2%80%94%20a%20Self-Hosted%20Enterprise%20AI%20Platform%20with%20Citation-Grounded%20RAG%2C%205-Node%20Visual%20Agent%20Workflows%2C%20Local%20CRM%2C%20MCP%20Guardrails%20%26%20Multi-LLM%20Routing%20%F0%9F%94%A5%20Live%20UI%3A&url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Faurelia&hashtags=AIAgents,RAG,SelfHosted,MCP,OpenSource,GitHubTrending">
     <img src="https://img.shields.io/badge/Share%20on-X%20(Twitter)-0B1115?style=for-the-badge&logo=x&logoColor=F8FAFC" alt="Share on X" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannoris%2Faurelia">
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fannorisfdez%2Faurelia">
     <img src="https://img.shields.io/badge/Share%20on-LinkedIn-0B1115?style=for-the-badge&logo=linkedin&logoColor=14B8A6" alt="Share on LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://annoris.github.io/aurelia/">
+  <a href="https://annorisfdez.github.io/aurelia/">
     <img src="https://img.shields.io/badge/Launch-Live%20UI-0F766E?style=for-the-badge&logo=githubpages&logoColor=F8FAFC" alt="Launch Live UI" />
   </a>
 </div>
@@ -225,5 +223,5 @@ Believe businesses deserve private, citation-grounded AI with real guardrails? H
 <br />
 
 <div align="center">
-  <sub><strong>Aurelia AI</strong> (`v1.19.0`) · Put your business knowledge to work with full control · <a href="https://annoris.github.io/aurelia/">annoris.github.io/aurelia</a></sub>
+  <sub><strong>Aurelia AI</strong> (`v1.19.0`) · Put your business knowledge to work with full control · <a href="https://annorisfdez.github.io/aurelia/">annorisfdez.github.io/aurelia</a></sub>
 </div>
